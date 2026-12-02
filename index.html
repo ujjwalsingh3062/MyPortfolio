@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ujjwal Singh — MBA Candidate | Finance &amp; Management</title>
+  <meta name="description" content="Personal portfolio of Ujjwal Singh, MBA Candidate at Lovely Professional University specializing in corporate finance, financial analytics, and strategic value creation." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <style>
+    /* Contact section */
+    #contact .section-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    #contact .contact-cards--no-form {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 25px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    #contact .contact-card {
+      min-width: 0;
+    }
+
+    #contact .contact-card__value {
+      overflow-wrap: anywhere;
+    }
+
+    /* Certificate archive */
+    .certificate-group {
+      margin-top: 45px;
+    }
+
+    .certificate-group__heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(16, 33, 54, 0.15);
+    }
+
+    .certificate-group__heading h3 {
+      margin: 0;
+      color: #102136;
+      font-size: 1.5rem;
+    }
+
+    .certificate-group__heading span {
+      color: #777;
+      font-size: 0.85rem;
+    }
+
+    .certificate-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .certificate-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      min-width: 0;
+      padding: 22px;
+      background: #fff;
+      border: 1px solid rgba(16, 33, 54, 0.10);
+      border-radius: 10px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .certificate-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(16, 33, 54, 0.09);
+    }
+
+    .certificate-item__provider {
+      display: inline-block;
+      margin-bottom: 10px;
+      color: #9a7b45;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .certificate-item h4 {
+      margin: 0;
+      color: #102136;
+      font-size: 1rem;
+      line-height: 1.55;
+    }
+
+    .certificate-item__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      color: #102136;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1px solid #b69862;
+      padding-bottom: 4px;
+    }
+
+    .certificate-item__link:hover {
+      color: #9a7b45;
+    }
+
+    @media (max-width: 900px) {
+      .certificate-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 650px) {
+      #contact .contact-cards--no-form {
+        grid-template-columns: 1fr;
+      }
+
+      .certificate-list {
+        grid-template-columns: 1fr;
+      }
+
+      .certificate-group__heading {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+
+
+  <!-- STICKY NAVIGATION BAR -->
+  <header class="site-header" id="top-header">
+    <div class="container navbar">
+      <a href="#home" class="brand" aria-label="Ujjwal Singh Home">
+        <span class="brand__monogram">US</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="is-active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn--primary btn--sm">Let’s Connect</a>
+        <button class="nav-toggle" id="navToggle" type="button"
+          aria-label="Open navigation menu" aria-expanded="false"
+          aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  
+  <!-- MOBILE NAVIGATION -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul class="mobile-menu__list">
+      <li><a href="#home">Home <span>01</span></a></li>
+      <li><a href="#about">About <span>02</span></a></li>
+      <li><a href="#education">Education <span>03</span></a></li>
+      <li><a href="#leadership">Leadership <span>04</span></a></li>
+      <li><a href="#certifications">Certifications <span>05</span></a></li>
+      <li><a href="#projects">Projects <span>06</span></a></li>
+      <li><a href="#skills">Skills <span>07</span></a></li>
+      <li><a href="#contact">Contact <span>08</span></a></li>
+    </ul>
+    <div class="mobile-menu__footer">
+      <a href="#contact" class="btn btn--primary">Let’s Connect</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content reveal">
+            <div class="hero__top-meta">
+              <span class="hero__label">MBA STUDENT | FINANCE &amp; MANAGEMENT</span>
+              <span class="status-pill">
+                <span class="status-pill__dot" aria-hidden="true"></span>
+                Open to Corporate Finance &amp; Advisory Opportunities
+              </span>
+            </div>
+
+            <h1 class="hero__headline">
+              From <span class="accent-word">"What If?"</span> to
+              <span class="accent-word">"What’s Next."</span>
+            </h1>
+
+            <div class="hero__intro">
+              <p>
+                I am Ujjwal Singh, an MBA candidate at Lovely Professional University driven by a
+                commitment to sound financial management and strategic value creation. Throughout my
+                postgraduate studies, I have focused on mastering the core pillars of corporate
+                finance—capital budgeting, risk assessment, and financial statement analysis.
+              </p>
+              <p>
+                I enjoy tackling business challenges with a structured, numbers-first approach,
+                ensuring that every strategic move is backed by solid financial logic. I am looking
+                to launch my career in corporate finance or advisory, where I can help organizations
+                optimize resources, manage risk, and achieve sustainable profitability.
+              </p>
+            </div>
+           
+
+            <div class="hero__cta">
+              <a href="#projects" class="btn btn--primary">Explore My Work</a>
+              <a href="#contact" class="btn btn--outline">Let’s Connect</a>
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+              <span class="scroll-indicator__line" aria-hidden="true"></span>
+              Scroll to explore
+            </a>
+          </div>
+          
+
+          <div class="hero__portrait-wrap reveal">
+            <div class="portrait-frame">
+              <img 
+              src="assets/portrait.jpg.jpeg"
+              alt="Ujjwal Singh— MBA Candidate"
+              class="profile-photo"
+              / >
+
+            </div>
+            <div class="portrait-caption">
+              <span><strong>Ujjwal Singh</strong></span>
+              <span>Lovely Professional University</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+     <!-- RESUME DOWNLOAD BAR -->
+<section class="resume-bar">
+  <div class="container resume-bar__content">
+    <div class="resume-bar__text">
+      <span class="resume-bar__eyebrow">MY PROFESSIONAL PROFILE</span>
+      <h2>Want to Know More About Me?</h2>
+      <p>Download my resume to explore my education, skills, certifications and projects.</p>
+    </div>
+
+    <a href="assets/Ujjwal-Singh-Resume.pdf"
+       class="btn btn--primary resume-bar__button"
+       download="Ujjwal-Singh-Resume.pdf">
+      <span>Download My Resume</span>
+      <span aria-hidden="true">↓</span>
+    </a>
+  </div>
+</section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section section--ivory" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Profile</span>
+          <h2 class="section-heading">A Little About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="reveal">
+            <blockquote class="about-statement">
+              “I believe meaningful business decisions begin with curiosity, critical thinking and
+              a clear understanding of data.”
+            </blockquote>
+
+            <div class="about-copy">
+              <p>
+                I am Ujjwal Singh, an MBA candidate at Lovely Professional University with a deep
+                interest in financial analytics, data visualization, and corporate strategy. My
+                coursework and hands-on training in tools like Microsoft Excel and Power BI have
+                taught me how to look beyond raw spreadsheets to uncover the real story behind
+                business performance.
+              </p>
+              <p>
+                I thrive on transforming complex financial data into clear, visual insights that
+                guide smarter decisions. As I prepare to step into the finance industry, I am eager
+                to contribute to roles in financial planning and analysis (FP&amp;A), business
+                intelligence, or corporate finance where analytical rigor drives growth.
+              </p>
+            </div>
+          </div>
+
+          <aside class="info-panel reveal" aria-label="Academic and Professional Summary">
+            <div class="info-panel__header">
+              <h3 class="info-panel__title">Candidate Dossier</h3>
+              <span class="info-panel__tag">Overview</span>
+            </div>
+
+            <dl class="info-list">
+              <div class="info-list__item">
+                <dt class="info-list__label">Candidate</dt>
+                <dd class="info-list__value">Ujjwal Singh</dd>
+              </div>
+              <div class="info-list__item">
+                <dt class="info-list__label">Program</dt>
+                <dd class="info-list__value">Master of Business Administration (MBA)</dd>
+              </div>
+              <div class="info-list__item">
+                <dt class="info-list__label">Institution</dt>
+                <dd class="info-list__value">Lovely Professional University, Phagwara</dd>
+              </div>
+              <div class="info-list__item">
+                <dt class="info-list__label">Focus Pillars</dt>
+                <dd class="info-list__value">
+                  Corporate Finance, Capital Budgeting, Risk Assessment &amp; Financial Statement Analysis
+                </dd>
+              </div>
+              <div class="info-list__item">
+                <dt class="info-list__label">Target Roles</dt>
+                <dd class="info-list__value">
+                  Corporate Finance, Advisory, FP&amp;A &amp; Business Intelligence
+                </dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="section section--warm-blue" id="education">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-eyebrow">Academic Background</span>
+            <h2 class="section-heading">My Education</h2>
+          </div>
+          <p class="section-subtitle">
+            Academic foundation spanning commerce, financial management, and postgraduate business
+            administration.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-card timeline-card--active reveal">
+            <span class="timeline-card__status">Currently Pursuing</span>
+            <div>
+              <h3 class="timeline-card__degree">Master of Business Administration (MBA)</h3>
+              <p class="timeline-card__school">Lovely Professional University, Phagwara</p>
+            </div>
+            <span class="timeline-card__badge">2026–2028</span>
+          </li>
+
+          <li class="timeline-card reveal">
+            <span class="timeline-card__status">Completed – 2025</span>
+            <div>
+              <h3 class="timeline-card__degree">Bachelor of Commerce (B.Com)</h3>
+              <p class="timeline-card__school">University of Allahabad</p>
+            </div>
+            <span class="timeline-card__badge">Year: 2025</span>
+          </li>
+
+          <li class="timeline-card reveal">
+            <span class="timeline-card__status">Secondary Education</span>
+            <div>
+              <h3 class="timeline-card__degree">Class XII</h3>
+              <p class="timeline-card__school">
+                Kendriya Vidyalaya, IFFCO, Phulpur, Uttar Pradesh
+              </p>
+            </div>
+            <span class="timeline-card__badge">Senior Secondary</span>
+          </li>
+
+          <li class="timeline-card reveal">
+            <span class="timeline-card__status">Secondary Education</span>
+            <div>
+              <h3 class="timeline-card__degree">Class X</h3>
+              <p class="timeline-card__school">
+                Kendriya Vidyalaya, IFFCO, Phulpur, Uttar Pradesh
+              </p>
+            </div>
+            <span class="timeline-card__badge">Secondary</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP & EXPERIENCE -->
+    <section class="section section--ivory" id="leadership">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-eyebrow">Leadership &amp; Experience</span>
+            <h2 class="section-heading">Beyond Academics</h2>
+          </div>
+          <p class="section-subtitle">
+            My school and university journey has given me opportunities to take leadership
+            responsibilities, practice teamwork, and contribute to meaningful community initiatives.
+          </p>
+        </div>
+
+        <div class="leadership-grid">
+          <article class="experience-card reveal">
+            <div>
+              <span class="experience-card__index">01</span>
+              <h3 class="experience-card__title">National Level Badminton</h3>
+              <p class="experience-card__desc">
+                Represented my school at the National Level in badminton singles and doubles,
+                developing strong teamwork and gaining hands-on leadership experience by leading my
+                team.
+              </p>
+            </div>
+            <div class="experience-card__footer">
+              <span class="experience-tag">Activities: Singles and Doubles Matches</span>
+              <span class="experience-tag">Team Leadership</span>
+            </div>
+          </article>
+
+          <article class="experience-card reveal">
+            <div>
+              <span class="experience-card__index">02</span>
+              <h3 class="experience-card__title">Event Coordinator – University Welfare Club</h3>
+              <p class="experience-card__desc">
+                Served as Event Coordinator during the third year of my Bachelor’s degree,
+                supporting the coordination and organisation of university welfare club events and
+                activities.
+              </p>
+            </div>
+            <div class="experience-card__footer">
+              <span class="experience-tag">Event Coordination</span>
+              <span class="experience-tag">Community Initiatives</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & LEARNING SECTION -->
+    <section class="section section--soft-blue" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Continuous Professional Development</span>
+          <h2 class="section-heading">Learning &amp; Certifications</h2>
+        </div>
+
+        <!-- ONGOING LEARNING -->
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <div>
+              <div class="cert-card__header">
+                <span class="cert-badge--ongoing">Running / In Progress</span>
+                <span class="cert-type-label">Ongoing Professional Learning</span>
+              </div>
+
+              <h3 class="cert-card__title cert-card__title--spaced">
+                Microsoft Excel, Power BI and Tableau – From Basics to Advanced, AI Tools
+                (ChatGPT, Claude, Copilot, Google Gemini)
+              </h3>
+            </div>
+
+            <div class="cert-card__meta">
+              <div>
+                <span class="cert-card__meta-label">Institution</span>
+                <span class="cert-card__meta-value">Lovely Professional University (LPU)</span>
+              </div>
+              <div>
+                <span class="cert-card__meta-label">Course Status</span>
+                <span class="cert-card__meta-value">Running / In Progress</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- EY LEARNING CERTIFICATES -->
+        <div class="certificate-group reveal">
+          <div class="certificate-group__heading">
+            <h3>EY Learning Certificates</h3>
+            <span>05 Certificates</span>
+          </div>
+
+          <div class="certificate-list">
+            
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">EY Learning</span>
+                <h4>AI for Productivity</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/EY%20learning/AI%20for%20Productivity-certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">EY Learning</span>
+                <h4>AI in Spreadsheets</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/EY%20learning/AI%20in%20Spreadsheets-certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+           
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">EY Learning</span>
+                <h4>AI Powered Cybersecurity</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/EY%20learning/AI%20Powered%20Cybersecurity-certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">EY Learning</span>
+                <h4>Design Thinking &amp; UX/UI</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/EY%20learning/Design%20Thinking%20%26%20UX%20UI-certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+           
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">EY Learning</span>
+                <h4>Prompt Engineering for Study and Work</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/EY%20learning/Prompt%20Engineering%20for%20Study%20and%20Work-certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+            
+          </div>
+        </div>
+
+        <!-- LINKEDIN LEARNING CERTIFICATES -->
+        <div class="certificate-group reveal">
+          <div class="certificate-group__heading">
+            <h3>LinkedIn Learning Certificates</h3>
+            <span>06 Certificates</span>
+          </div>
+
+          <div class="certificate-list">
+            
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">LinkedIn Learning</span>
+                <h4>Advanced Excel for Financial Planning and Analysis (FPA)</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/Linkedin/CertificateOfCompletion_Advanced%20Excel%20for%20Financial%20Planning%20and%20Analysis%20FPA.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">LinkedIn Learning</span>
+                <h4>Communication Foundations</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/Linkedin/CertificateOfCompletion_Communication%20Foundations.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+           
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">LinkedIn Learning</span>
+                <h4>Digital Marketing Foundations</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/Linkedin/CertificateOfCompletion_Digital%20Marketing%20Foundations.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">LinkedIn Learning</span>
+                <h4>Financial Planning and Analysis (FPA) Foundations</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/Linkedin/CertificateOfCompletion_Financial%20Planning%20and%20Analysis%20FPA%20Foundations.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+       
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">LinkedIn Learning</span>
+                <h4>Power BI Dashboards for Beginners</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/Linkedin/CertificateOfCompletion_Power%20BI%20Dashboards%20for%20Beginners.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+         
+
+            <article class="certificate-item">
+              <div>
+                <span class="certificate-item__provider">LinkedIn Learning</span>
+                <h4>Strategic Content Marketing: Attract, Engage and Retain</h4>
+              </div>
+              <a class="certificate-item__link" href="Certificate/Linkedin/CertificateOfCompletion_Strategic%20Content%20Marketing%20Attract%20Engage%20and%20Retain.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </article>
+
+           
+
+           
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED PROJECTS SECTION -->
+    <section class="section section--ivory" id="projects">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-eyebrow">Academic &amp; Practical Portfolio</span>
+            <h2 class="section-heading">Selected Work</h2>
+          </div>
+          <p class="section-subtitle">
+            A collection of academic and practical projects reflecting my interests in finance,
+            economics, research and marketing.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 01 -->
+          <article class="project-card project-card--featured reveal">
+            <div class="project-visual project-visual--navy" aria-hidden="true">
+              <svg viewBox="0 0 440 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="28" y1="132" x2="412" y2="132" stroke="rgba(250,248,243,0.22)" stroke-width="1" />
+                <line x1="28" y1="92" x2="412" y2="92" stroke="rgba(250,248,243,0.12)" stroke-width="1" stroke-dasharray="4 4" />
+                <line x1="28" y1="52" x2="412" y2="52" stroke="rgba(250,248,243,0.12)" stroke-width="1" stroke-dasharray="4 4" />
+                <rect x="64" y="68" width="32" height="64" stroke="#B69862" stroke-width="1.2" fill="rgba(182,152,98,0.16)" />
+                <rect x="106" y="48" width="32" height="84" stroke="#FAF8F3" stroke-width="1.2" fill="rgba(250,248,243,0.1)" />
+                <rect x="184" y="78" width="32" height="54" stroke="#B69862" stroke-width="1.2" fill="rgba(182,152,98,0.16)" />
+                <rect x="226" y="58" width="32" height="74" stroke="#FAF8F3" stroke-width="1.2" fill="rgba(250,248,243,0.1)" />
+                <rect x="304" y="62" width="32" height="70" stroke="#B69862" stroke-width="1.2" fill="rgba(182,152,98,0.16)" />
+                <rect x="346" y="38" width="32" height="94" stroke="#FAF8F3" stroke-width="1.2" fill="rgba(250,248,243,0.1)" />
+                <path d="M80 62 L200 72 L320 55 L362 32" stroke="#B69862" stroke-width="1.5" />
+                <circle cx="80" cy="62" r="3" fill="#B69862" />
+                <circle cx="200" cy="72" r="3" fill="#B69862" />
+                <circle cx="320" cy="55" r="3" fill="#B69862" />
+                <circle cx="362" cy="32" r="3" fill="#FAF8F3" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div>
+                <div class="project-meta">
+                  <span class="project-number">01</span>
+                  <span class="project-category">Research | Economics</span>
+                </div>
+                <h3 class="project-title">FINANCIAL ANALYSIS OF SHIVALIK RASAYAN LTD vs DHANUKA AGRITECH LTD.</h3>
+                <p class="project-desc">
+                  Studied the financial performance of two companies in the agrochemical sector.
+                  Analysed liquidity, profitability and solvency ratios.
+                </p>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="project-link-btn" data-project="1"
+                  aria-label="View details for Financial Analysis of Shivalik Rasayan Ltd vs Dhanuka Agritech Ltd">
+                  View Project <span>&rarr;</span>
+                </button>
+                <span class="project-edit-hint">Report slot ready</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="project-card project-card--medium reveal">
+            <div class="project-visual project-visual--cream" aria-hidden="true">
+              <svg viewBox="0 0 340 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="46" y="36" width="88" height="88" stroke="#102136" stroke-width="1.2" stroke-dasharray="5 4" />
+                <path d="M148 80 H192" stroke="#B69862" stroke-width="1.5" />
+                <path d="M185 74 L193 80 L185 86" stroke="#B69862" stroke-width="1.5" />
+                <rect x="206" y="36" width="88" height="88" fill="#102136" />
+                <rect x="216" y="46" width="68" height="68" stroke="#B69862" stroke-width="1" />
+                <circle cx="250" cy="80" r="18" stroke="#FAF8F3" stroke-width="1.2" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div>
+                <div class="project-meta">
+                  <span class="project-number">02</span>
+                  <span class="project-category">Marketing | Branding</span>
+                </div>
+                <h3 class="project-title">UNIBRAND TO BRAND</h3>
+                <p class="project-desc">
+                  A product branding project focused on transforming an unbranded product into a
+                  marketable brand through brand identity, positioning and marketing strategies.
+                </p>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="project-link-btn" data-project="2"
+                  aria-label="View details for Unibrand to Brand">
+                  View Project <span>&rarr;</span>
+                </button>
+                <span class="project-edit-hint">Case deck slot ready</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 -->
+          <article class="project-card project-card--half reveal">
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 380 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="190" cy="80" r="22" stroke="#102136" stroke-width="1.5" fill="#FAF8F3" />
+                <circle cx="190" cy="80" r="46" stroke="#B69862" stroke-width="1" stroke-dasharray="4 4" />
+                <circle cx="190" cy="80" r="68" stroke="rgba(16,33,54,0.22)" stroke-width="1" />
+                <circle cx="88" cy="48" r="7" fill="#102136" />
+                <circle cx="294" cy="52" r="7" fill="#B69862" />
+                <circle cx="96" cy="116" r="7" fill="#B69862" />
+                <circle cx="288" cy="118" r="7" fill="#102136" />
+                <line x1="94" y1="51" x2="170" y2="74" stroke="#102136" stroke-width="1" />
+                <line x1="288" y1="54" x2="210" y2="75" stroke="#102136" stroke-width="1" />
+                <line x1="102" y1="113" x2="171" y2="88" stroke="#102136" stroke-width="1" />
+                <line x1="282" y1="115" x2="209" y2="88" stroke="#102136" stroke-width="1" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div>
+                <div class="project-meta">
+                  <span class="project-number">03</span>
+                  <span class="project-category">Marketing | Affiliate</span>
+                </div>
+                <h3 class="project-title">GUPPY MOMS AFFILIATE MARKETING</h3>
+                <p class="project-desc">
+                  An affiliate marketing project focused on promoting Guppy Moms through brand
+                  communication and promotional marketing activities.
+                </p>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="project-link-btn" data-project="3"
+                  aria-label="View details for Guppy Moms Affiliate Marketing">
+                  View Project <span>&rarr;</span>
+                </button>
+                <span class="project-edit-hint">Report slot ready</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 04 -->
+          <article class="project-card project-card--half project-card--placeholder reveal">
+            <div class="project-visual project-visual--cream" aria-hidden="true">
+              <svg viewBox="0 0 380 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="65" y="26" width="250" height="108" stroke="rgba(16,33,54,0.28)" stroke-width="1" stroke-dasharray="6 4" />
+                <line x1="190" y1="56" x2="190" y2="104" stroke="#B69862" stroke-width="1.5" />
+                <line x1="166" y1="80" x2="214" y2="80" stroke="#B69862" stroke-width="1.5" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div>
+                <div class="project-meta">
+                  <span class="project-number">04</span>
+                  <span class="project-category">Upcoming | Editable Slot</span>
+                </div>
+                <h3 class="project-title">UPCOMING FINANCE OR ANALYTICS PROJECT</h3>
+                <p class="project-desc">
+                  Reserved portfolio card ready to showcase future corporate finance, data
+                  visualization, or business research work along with downloadable reports and
+                  visuals.
+                </p>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="project-link-btn" data-project="4"
+                  aria-label="View editable template details for Project 04">
+                  View Template <span>&rarr;</span>
+                </button>
+                <span class="project-edit-hint">Ready to customize</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section section--warm-blue" id="skills">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-eyebrow">Capabilities Framework</span>
+            <h2 class="section-heading">Tools &amp; Skills</h2>
+          </div>
+          <p class="section-subtitle">
+            Organized competency groups structured for clarity and ongoing updates as coursework and
+            certifications advance.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <div class="skill-group__header">
+              <h3 class="skill-group__title">Finance &amp; Business</h3>
+              <span class="skill-group__num">01</span>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-chip">Capital Budgeting</li>
+              <li class="skill-chip">Risk Assessment</li>
+              <li class="skill-chip">Financial Statement Analysis</li>
+              <li class="skill-chip">Liquidity, Profitability &amp; Solvency Ratios</li>
+              <li class="skill-chip skill-chip--editable">+ Add Skill</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group__header">
+              <h3 class="skill-group__title">Business Analytics</h3>
+              <span class="skill-group__num">02</span>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-chip">Financial Analytics</li>
+              <li class="skill-chip">Data Visualization</li>
+              <li class="skill-chip">Business Intelligence Concepts</li>
+              <li class="skill-chip skill-chip--editable">+ Add Skill</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group__header">
+              <h3 class="skill-group__title">Marketing &amp; Research</h3>
+              <span class="skill-group__num">03</span>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-chip">Brand Identity &amp; Positioning</li>
+              <li class="skill-chip">Affiliate &amp; Promotional Marketing</li>
+              <li class="skill-chip">Sector &amp; Company Research</li>
+              <li class="skill-chip skill-chip--editable">+ Add Skill</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group__header">
+              <h3 class="skill-group__title">Technical &amp; Digital Tools</h3>
+              <span class="skill-group__num">04</span>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-chip">Microsoft Excel</li>
+              <li class="skill-chip">Power BI</li>
+              <li class="skill-chip">Tableau (In Progress)</li>
+              <li class="skill-chip skill-chip--editable">+ Add Tool</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section section--ivory" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-heading">Let’s Create Something Meaningful.</h2>
+          <p class="section-subtitle">
+            Open to professional opportunities, collaborations and meaningful conversations.
+          </p>
+        </div>
+
+        <div class="contact-cards contact-cards--no-form">
+          <div class="contact-card">
+            <span class="contact-card__label">Email Address</span>
+            <a href="mailto:ujjwalsingh3062@gmail.com" class="contact-card__value">
+              ujjwalsingh3062@gmail.com
+            </a>
+            <span class="contact-card__hint">Click here to send me an email</span>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-card__label">LinkedIn Profile</span>
+            <a href="https://www.linkedin.com/in/ujjwal-singh-75271b426?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              class="contact-card__value" target="_blank" rel="noopener noreferrer">
+              Visit My LinkedIn Profile
+            </a>
+            <span class="contact-card__hint">Connect with me professionally on LinkedIn</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-monogram">US</div>
+          <p class="footer-tagline">“The Clarity Behind Your Best Decisions.”</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-social">
+            <li><a href="mailto:ujjwalsingh3062@gmail.com">Email Me</a></li>
+            <li>
+              <a href="https://www.linkedin.com/in/ujjwal-singh-75271b426?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ujjwal Singh. All rights reserved.</p>
+        <p>MBA Candidate · Lovely Professional University</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true"
+    aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow" id="modalCategory">Category</span>
+          <h3 class="section-heading modal-title-size" id="modalTitle">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalClose"
+          aria-label="Close project details">&times;</button>
+      </div>
+
+      <p class="project-desc" id="modalDescription"></p>
+
+      <div class="modal-slots">
+        <div class="modal-slot">
+          <span class="modal-slot__label">Scope &amp; Focus</span>
+          <p class="modal-slot__value" id="modalScope"></p>
+        </div>
+        <div class="modal-slot">
+          <span class="modal-slot__label">Findings &amp; Results (Editable)</span>
+          <p class="modal-slot__value" id="modalResults"></p>
+        </div>
+        <div class="modal-slot">
+          <span class="modal-slot__label">Attachments / Presentation Link (Editable)</span>
+          <p class="modal-slot__value" id="modalLink"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN SCRIPT -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
